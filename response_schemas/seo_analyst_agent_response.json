@@ -1,0 +1,50 @@
+{
+  "agent_name": "SEO Analyst Agent",
+  "agent_id": "699f0ae332f194e3b7d6d1fc",
+  "description": "Performs real-time SEO analysis including keyword research, search intent mapping, content optimization suggestions, meta tag recommendations, and competitor content gap analysis using web search",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "result": {
+      "topic": "string",
+      "keywords": [
+        {
+          "keyword": "string",
+          "relevance": "string",
+          "search_intent": "string"
+        }
+      ],
+      "optimization_tips": [
+        "string"
+      ],
+      "meta_title": "string",
+      "meta_description": "string",
+      "competitor_insights": [
+        "string"
+      ],
+      "summary": "string"
+    }
+  },
+  "example_response": {
+    "result": {
+      "topic": "sample string",
+      "keywords": [
+        {
+          "keyword": "sample string",
+          "relevance": "sample string",
+          "search_intent": "sample string"
+        }
+      ],
+      "optimization_tips": [
+        "sample string"
+      ],
+      "meta_title": "sample string",
+      "meta_description": "sample string",
+      "competitor_insights": [
+        "sample string"
+      ],
+      "summary": "sample string"
+    }
+  }
+}

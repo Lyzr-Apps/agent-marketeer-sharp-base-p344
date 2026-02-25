@@ -1,0 +1,32 @@
+{
+  "agent_name": "Graphic Generator Agent",
+  "agent_id": "699f0ae370edc65e84c9229d",
+  "description": "Generates marketing visuals including social media graphics, blog hero images, ad banners, and promotional visuals based on user descriptions of style, dimensions, and brand direction",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "result": {
+      "graphic_type": "string",
+      "style": "string",
+      "description": "string",
+      "prompt_used": "string"
+    }
+  },
+  "example_response": {
+    "result": {
+      "graphic_type": "sample string",
+      "style": "sample string",
+      "description": "sample string",
+      "prompt_used": "sample string"
+    }
+  },
+  "has_module_outputs": true,
+  "module_outputs_example": {
+    "artifact_files": [
+      {
+        "file_url": "https://example.com/image.png"
+      }
+    ]
+  }
+}
